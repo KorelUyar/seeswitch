@@ -38,7 +38,6 @@ Needs macOS 14 or later. Tested so far on macOS 27 with Apple silicon.
 ## Good to know
 
 - **If SeeSwitch quits or crashes,** Apple's own ⌘Tab is back at once. SeeSwitch changes no setting of macOS.
-- **Before an exam with Safe Exam Browser, quit SeeSwitch.** If you forget, it stands aside by itself while the exam runs.
 - **How it gives a window the keyboard:** macOS often brings a window to the front but leaves the keyboard elsewhere. So
   SeeSwitch sends the chosen app a small signal. By its form it is a mouse click, far outside every window, and it presses
   nothing. Password fields and macOS' login and permission windows never
