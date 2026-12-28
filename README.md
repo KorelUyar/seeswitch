@@ -41,7 +41,7 @@ Needs macOS 14 or later. Tested so far on macOS 27 with Apple silicon.
 - **How it gives a window the keyboard:** macOS often brings a window to the front but leaves the keyboard elsewhere. So
   SeeSwitch sends the chosen app a small signal. By its form it is a mouse click, far outside every window, and it presses
   nothing. Password fields and macOS' login and permission windows never
-  get it, and nobody gets it while Safe Exam Browser runs. A program that listens to mouse
+  get it. A program that listens to mouse
   events, such as a click counter, may notice it.
 - **To remove it,** quit SeeSwitch and drag it to the Trash. You can take away the two permissions in System Settings →
   Privacy & Security.
